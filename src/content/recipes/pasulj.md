@@ -38,7 +38,7 @@ tags:
   - beans
 ---
 
-Pasulj is the Serbian counterpart of grah, with the same beans and the same
-smoked ribs, but more paprika and a thicker broth. Pinto beans give a creamier
+Pasulj, known in Croatia as grah, is cooked with smoked ribs, plenty of paprika
+and a thick broth. Pinto beans give a creamier
 result, but any large white bean works. Salt only at the end, since salt makes
 the skins tough. Serve with raw onion and rakija for the full effect.

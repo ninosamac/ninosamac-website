@@ -5,7 +5,7 @@ description: >-
   Serbian pinto bean stew in a thick, paprika-red broth, cooked low and slow
   with smoked ribs and dried peppers.
 hero: ./pasulj.webp
-heroCredit: "Photo: Petar Milošević, CC BY-SA 4.0, via Wikimedia Commons"
+heroCredit: "Photo: domacirecepti.net"
 servings: 6
 prepMinutes: 20
 cookMinutes: 120

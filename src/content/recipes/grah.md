@@ -5,7 +5,7 @@ description: >-
   Croatian bean stew with smoked pork and sausage, simmered until the broth
   turns thick and sweet — winter lunch with bread and pickles.
 hero: ./grah.webp
-heroCredit: "Photo: Ivana Sokolović, CC BY 2.0, via Wikimedia Commons"
+heroCredit: Photo © Podravka
 servings: 6
 prepMinutes: 20
 cookMinutes: 120

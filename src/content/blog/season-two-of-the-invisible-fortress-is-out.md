@@ -60,9 +60,7 @@ If you want to begin with one payment followed through the whole stack, start
 with episode 13.
 
 Every factual claim in the narration is tied to a source I read, and where a
-framing is my own the series says so. The new regulation was still moving when I
-finished, so episode 23 is dated, and I will correct it if the vote scheduled for
-mid-December changes the picture. The narration is a synthetic voice and the
+framing is my own the series says so. The narration is a synthetic voice and the
 illustrations are AI-generated unless credited, and the videos are labelled that
 way on YouTube. Educational overview, not legal or financial advice.
 

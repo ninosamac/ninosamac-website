@@ -53,6 +53,8 @@ Multi-factor authentication and mobile banking products serving dozens of banks.
 
 - Modernization of the core product from a standalone **Java 8** application to **Java 21 running in Docker**.
 - Build and maintain the MFA product, integrating against Oracle, MS SQL Server, H2 and PostgreSQL.
+- Implemented a **licensing application covering all products**: management UI with usage
+  reporting and expiration alerts, plus license delivery and revocation mechanisms.
 - Refactored the entire test suite and streamlined the test framework into an automated pipeline, cutting manual effort and shortening feedback loops. CI down to 35 mins from 90 mins.
 - Mobile banking **app development** plus front-desk duty — frontline triage and resolution of customer-reported issues.
 - Stack: Java 21, Spring Boot, SQL (Oracle / MS SQL Server / PostgreSQL), Docker, GitLab CI.
@@ -117,6 +119,7 @@ Strategies for Managing Technical Teams · Leading a Cross-functional Team · Cu
 ## Projects
 
 - **[vinoigitare.com](https://www.vinoigitare.com)** — a guitar chords and lyrics sharing app for ex-Yugoslav pop and rock songs. Built and run solo; currently live.
+- **[YouTube: The Engineering of the Mind](https://www.youtube.com/@ninosamac)** — a nineteen-episode educational series on how thinking machines work, from Babbage's engine to transformers. Hobby project: scripts, narration and visuals built with a self-made AI-assisted toolchain.
 - **[YouTube: @nino-explain](https://www.youtube.com/@nino-explain)** — a channel of narrated videos, made with AI.
 
 Earlier hobby projects, no longer maintained: a mind-mapping web app (with some applied-AI experimentation).

@@ -18,7 +18,7 @@ draft: false
 It is out. **The Engineering of the Mind** is finally on YouTube, and I am
 proud of it.
 
-Nineteen episodes, each forty to seventy-five minutes, in order: from Babbage's
+Nineteen episodes, each forty to seventy-six minutes, in order: from Babbage's
 engine that existed only on paper, through Ada Lovelace, Turing and the war
 machine, the mathematics of learning, silicon, GPUs and clusters, the
 transformer, and what comes next. It is for people who like to see the

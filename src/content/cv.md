@@ -119,8 +119,7 @@ Strategies for Managing Technical Teams · Leading a Cross-functional Team · Cu
 ## Projects
 
 - **[vinoigitare.com](https://www.vinoigitare.com)** — a guitar chords and lyrics sharing app for ex-Yugoslav pop and rock songs. Built and run solo; currently live.
-- **[YouTube: The Engineering of the Mind](https://www.youtube.com/@ninosamac)** — a nineteen-episode educational series on how thinking machines work, from Babbage's engine to transformers. Hobby project: scripts, narration and visuals built with a self-made AI-assisted toolchain.
-- **[YouTube: @nino-explain](https://www.youtube.com/@nino-explain)** — a channel of narrated videos, made with AI.
+- **[YouTube: @ninosamac](https://www.youtube.com/@ninosamac)** — a channel of narrated videos, made with AI, including **The Engineering of the Mind**, a nineteen-episode educational series on how thinking machines work, from Babbage's engine to transformers. Hobby project: scripts, narration and visuals built with a self-made AI-assisted toolchain.
 
 Earlier hobby projects, no longer maintained: a mind-mapping web app (with some applied-AI experimentation).
 
